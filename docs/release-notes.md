@@ -1,5 +1,23 @@
 # Release Notes
 
+
+### 2.1.0 (Build xx)
+
+**🎉 Released:**
+- xx December 2026
+
+**🔨 Improvements:**
+- **Link All Synced Keyframes** (Thanks for requesting, Levi Allen!)
+  - All keyframes located at the same point in time as other keyframes in visible graphs can be linked with one another with the **Link All Synced Keyframes** command. We expect this to be most useful with the 360° Reframe effect, where you often want keyframe positions and handle smoothness to be in sync between parameters.
+- **Cycle through easing modes with Command- or Option-click** (Thanks for requesting, Doom Lord!)
+    -  `Command`-click or `Option`-click on a keyframe to cycle through the easing options. If one keyframe is selected, easing applies to Ease Left+Right; if more than one keyframe is selected, easing applies to the curve(s) with Ease In+Out. 
+      - The first `Command`-click or `Option`-click still removes handles to create a linear keyframe. Also, `Command`-drag or `Option`-drag still adds manual handles.
+
+**🐞 Bug Fix:**
+- Motion blur is now correctly applied to the edges of clips.
+
+---
+
 ### 2.0.1 (Build 60)
 
 **🎉 Released:**
