@@ -1,5 +1,20 @@
 # Release Notes
 
+### 2.1.0 (Build 61)
+
+**🎉 Released:**
+- 12th December 2026
+
+**🔨 Improvements:**
+- You can now link all matching keyframes across multiple graphs in one go! Simply right-click in a graph, or open the graph menu, and choose **Link All Synced Keyframes**. Any keyframes at the same point in time across visible graphs will automatically be linked together.
+- You can now repeatedly `Command-click (⌘)` or `Option-click (⌥)` on a keyframe to cycle through the available easing presets, without having to open a menu. This also works with multiple selected keyframes and linked keyframes.
+
+**🐞 Bug Fixes:**
+- Fixed an issue where settings saved using **Save Current Settings as Default** weren’t always applied correctly to new instances of Keyframe Toolbox.
+- Fixed an issue where Motion Blur could appear incorrectly near the edges of the frame.
+
+---
+
 ### 2.0.1 (Build 60)
 
 **🎉 Released:**
