@@ -1,10 +1,9 @@
 # Release Notes
 
-
-### 2.1.0 (Build xx)
+### 2.1.0 (Build 61)
 
 **🎉 Released:**
-- xx December 2026
+- 12th December 2026
 
 **🔨 Improvements:**
 - **Link All Synced Keyframes** (Thanks for requesting, Levi Allen!)
@@ -13,8 +12,9 @@
     -  `Command`-click or `Option`-click on a keyframe to cycle through the easing options. If one keyframe is selected, easing applies to Ease Left+Right; if more than one keyframe is selected, easing applies to the curve(s) with Ease In+Out. 
       - The first `Command`-click or `Option`-click still removes handles to create a linear keyframe. Also, `Command`-drag or `Option`-drag still adds manual handles.
 
-**🐞 Bug Fix:**
-- Motion blur is now correctly applied to the edges of clips.
+**🐞 Bug Fixes:**
+- Fixed an issue where settings saved using **Save Current Settings as Default** weren’t always applied correctly to new instances of Keyframe Toolbox.
+- Fixed an issue where Motion Blur could appear incorrectly near the edges of the frame.
 
 ---
 
