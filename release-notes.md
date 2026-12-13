@@ -6,8 +6,11 @@
 - 12th December 2026
 
 **🔨 Improvements:**
-- You can now link all matching keyframes across multiple graphs in one go! Simply right-click in a graph, or open the graph menu, and choose **Link All Synced Keyframes**. Any keyframes at the same point in time across visible graphs will automatically be linked together.
-- You can now repeatedly `Command-click (⌘)` or `Option-click (⌥)` on a keyframe to cycle through the available easing presets, without having to open a menu. This also works with multiple selected keyframes and linked keyframes.
+- **Link All Synced Keyframes** (Thanks for requesting, Levi Allen!)
+  - All keyframes located at the same point in time as other keyframes in visible graphs can be linked with one another with the **Link All Synced Keyframes** command. We expect this to be most useful with the 360° Reframe effect, where you often want keyframe positions and handle smoothness to be in sync between parameters.
+- **Cycle through easing modes with Command- or Option-click** (Thanks for requesting, Doom Lord!)
+    -  `Command`-click or `Option`-click on a keyframe to cycle through the easing options. If one keyframe is selected, easing applies to Ease Left+Right; if more than one keyframe is selected, easing applies to the curve(s) with Ease In+Out. 
+      - The first `Command`-click or `Option`-click still removes handles to create a linear keyframe. Also, `Command`-drag or `Option`-drag still adds manual handles.
 
 **🐞 Bug Fixes:**
 - Fixed an issue where settings saved using **Save Current Settings as Default** weren’t always applied correctly to new instances of Keyframe Toolbox.

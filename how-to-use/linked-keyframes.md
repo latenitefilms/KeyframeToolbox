@@ -5,6 +5,7 @@ Multiple keyframes on separate properties can be linked to keep time and handles
 ![](/static/linked-keyframes.png)
 
 - **Two or more keyframes positioned at the same point in time can be linked with the Link Keyframes command** in the right-click or graph menus.
+- All keyframes located at the same point in time as other keyframes in visible graphs can be linked with one another with the **Link All Synced Keyframes** command. `New in v2.1`
 - Linked keyframes are drawn with a **thicker outline**.
 - **Handle direction, handle length and keyframe time positions are synced** between linked keyframes.
 - **Keyframes can be unlinked manually**. Select one or more keyframes and choose “Unlink Keyframe(s)” in the menu.

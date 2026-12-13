@@ -23,6 +23,8 @@ Allowing predictable curve patterns to be used across one or more keyframes. `Ne
   - Back
 - For an illustration of how these graphs should appear, refer to https://easings.net.
   - Important: The easing curves shown here refer to the curve between two keyframes, not to the handles on a keyframe.
+- `Command`-click or `Option`-click on a keyframe to cycle through the easing options. If one keyframe is selected, easing applies to Ease Left+Right; if more than one keyframe is selected, easing applies to the curve(s) with Ease In+Out.  `NEW in version 2.1`
+  - The first `Command`-click or `Option`-click still removes handles to create a linear keyframe. Also, `Command`-drag or `Option`-drag still adds manual handles.
 
 <div style="padding:100.00% 0 0 0;position:relative;"><iframe src="https://player.vimeo.com/video/1185344571?h=d20889ee60&amp;badge=0&amp;autopause=0&amp;player_id=0&amp;app_id=58479%2Fembed" allow="autoplay; fullscreen; picture-in-picture" allowfullscreen="" frameborder="0" style="position:absolute;top:0;left:0;width:100%;height:100%;"></iframe></div>
 
